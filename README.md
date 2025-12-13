@@ -111,6 +111,13 @@ sudo a2enmod ssl
 # Reiniciamos el servicio de Apache
 systemctl restart apache2
 ```
-### 4 `Captura del certificado`
-### Fotografía del certificado
-![imagen1](images/certificado.png)
+### 4 `Capturas del proceso`
+
+> Instalacion Install Lamp
+![Install Lamp](images/instalacion-install_lamp.png) 
+
+> Instalacion setup_selfsigned_certificate
+![setup_selfsigned_certificate](images/instalacion_certificado.png) 
+
+> Certificado funcionando
+![Certificado](images/certificado.png)
